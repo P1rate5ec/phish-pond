@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security Awareness Moment</title>
+  <style>
+    :root { --bg:#f4f0e6; --ink:#17211f; --muted:#60706a; --line:#d7cdbc; --accent:#2f855a; --warn:#b7791f; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      background:
+        linear-gradient(90deg, rgba(23,33,31,.06) 1px, transparent 1px) 0 0 / 48px 48px,
+        linear-gradient(135deg, #f4f0e6, #e9ddc9);
+      color: var(--ink);
+    }
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      min-height: 100vh;
+      display: grid;
+      align-content: center;
+      padding: 42px 0;
+    }
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255,255,255,.62);
+      box-shadow: 0 28px 70px rgba(71, 57, 35, .18);
+      padding: clamp(24px, 5vw, 46px);
+    }
+    .eyebrow { margin: 0 0 12px; color: var(--accent); font-weight: 900; text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; }
+    h1 { margin: 0; font-size: clamp(2.3rem, 7vw, 5.5rem); line-height: .92; letter-spacing: 0; }
+    p { color: var(--muted); font-size: 1.08rem; line-height: 1.6; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 24px; }
+    .step { border: 1px solid var(--line); border-radius: 8px; padding: 18px; background: rgba(255,255,255,.48); }
+    .step strong { display:block; color: var(--warn); margin-bottom: 6px; }
+    @media (max-width: 760px) { .steps { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="panel">
+      <p class="eyebrow">Simulation complete</p>
+      <h1>Good pause. Better habit.</h1>
+      <p>This was a security-awareness simulation. No credentials were requested, no files were downloaded, and nobody needs to make a dramatic hallway announcement.</p>
+      <div class="steps">
+        <div class="step"><strong>Sender</strong>Check the domain, reply-to address, and whether the request fits the sender.</div>
+        <div class="step"><strong>Pressure</strong>Urgent payment, password, and document requests deserve a second look.</div>
+        <div class="step"><strong>Report</strong>Forward suspicious messages to your security team so the whole team gets sharper.</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+

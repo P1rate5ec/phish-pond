@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phish-pond"
+version = "1.0.0"
+description = "Consent-based phishing awareness simulator with CLI, Flask dashboard, and SQLite tracking."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["flask>=3.0.0"]
+
+[project.scripts]
+phish-pond = "phish_pond.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+phish_pond = ["templates/*.html", "email_templates/*.html"]
+
