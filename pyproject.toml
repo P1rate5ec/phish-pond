@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Consent-based phishing awareness simulator with CLI, Flask dashboard, and SQLite tracking."
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = ["flask>=3.0.0"]
+dependencies = ["flask>=3.0.0", "rich>=13"]
 
 [project.scripts]
 phish-pond = "phish_pond.cli:main"
