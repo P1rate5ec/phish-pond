@@ -4,7 +4,7 @@
 
 ### Authorized, consent-based phishing-awareness simulator — humanely bounded.
 
-![python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white) ![license](https://img.shields.io/badge/license-MIT-blueviolet) ![tests](https://img.shields.io/badge/tests-18%20passing-brightgreen) ![interface](https://img.shields.io/badge/interface-CLI%20%2B%20Web-22c55e) ![transmits](https://img.shields.io/badge/transmits-nothing%20by%20default-success)
+![python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white) ![license](https://img.shields.io/badge/license-MIT-blueviolet) ![tests](https://img.shields.io/badge/tests-26%20passing-brightgreen) ![interface](https://img.shields.io/badge/interface-CLI%20%2B%20Web-22c55e) ![transmits](https://img.shields.io/badge/transmits-nothing%20by%20default-success)
 
 *The point isn't to catch people. It's to teach them — and then prove it worked.*
 
@@ -354,7 +354,7 @@ that misuse by construction.
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -e .
-pytest -q                 # 18 tests, no network, no sleeps
+pytest -q                 # 26 tests, no network, no sleeps
 phish-pond --help
 ```
 
